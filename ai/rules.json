@@ -1,0 +1,8 @@
+{
+  "soil_types": ["Alluvial", "Black", "Red", "Laterite", "Sandy", "Clay", "Loamy", "Peaty"],
+  "climates": ["Arid", "Semi-Arid", "Subtropical Humid", "Tropical Wet", "Tropical Wet-Dry", "Temperate", "Highland"],
+  "pairs": {
+    "Black__Tropical Wet-Dry": {"crops": ["Cotton", "Soybean"], "why": "Black soil is fertile"},
+    "Alluvial__Subtropical Humid": {"crops": ["Rice", "Wheat"], "why": "Alluvial soil supports cereals"}
+  }
+}

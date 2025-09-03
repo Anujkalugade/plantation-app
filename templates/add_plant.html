@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Add Plant</h2>
+  <form method="post" enctype="multipart/form-data">
+    <input type="text" name="name" placeholder="Plant Name" required><br>
+    <textarea name="description" placeholder="Description"></textarea><br>
+    <input type="text" name="latitude" placeholder="Latitude"><br>
+    <input type="text" name="longitude" placeholder="Longitude"><br>
+    <input type="file" name="image"><br>
+    <button type="submit">Add Plant</button>
+  </form>
+{% endblock %}
